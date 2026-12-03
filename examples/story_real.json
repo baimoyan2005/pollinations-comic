@@ -1,0 +1,26 @@
+{
+  "title": "The Great Sandwich Heist",
+  "style": "bold black comic ink outlines, high contrast cel shading, graphic novel art",
+  "panels": [
+    {
+      "prompt": "a clever orange tabby cat standing on a dark kitchen counter at 3am, determined mischievous expression",
+      "speech": "I have a plan.",
+      "caption": "Elsewhere, a cat had a plan."
+    },
+    {
+      "prompt": "a giant appetizing sandwich on a plate with a dramatic spotlight",
+      "speech": "Target acquired.",
+      "caption": "The prize sat unguarded."
+    },
+    {
+      "prompt": "an orange tabby cat sprinting away with a sandwich in its mouth, energetic motion lines",
+      "speech": "Mission accomplished!",
+      "caption": "And then, it was gone."
+    },
+    {
+      "prompt": "an orange tabby cat sitting innocently with wide eyes, an empty plate behind it",
+      "speech": "...What sandwich?",
+      "caption": "A clean getaway, mostly."
+    }
+  ]
+}
